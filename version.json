@@ -1,7 +1,7 @@
 {
-  "version": "3.6.0",
+  "version": "3.7.0",
   "url": "https://github.com/caine777-data/podteleverseur-releases/releases/latest",
-  "notes": "Nouvelle version disponible.",
+  "notes": "Mes vidéos s'affiche immédiatement et se met à jour en arrière-plan",
   "version_minimale": "",
   "obligatoire": false
 }
