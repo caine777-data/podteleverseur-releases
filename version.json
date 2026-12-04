@@ -1,7 +1,7 @@
 {
-  "version": "3.7.0",
+  "version": "3.8.0",
   "url": "https://github.com/caine777-data/podteleverseur-releases/releases/latest",
-  "notes": "Mes vidéos s'affiche immédiatement et se met à jour en arrière-plan",
+  "notes": "Groupes de co-propriétaires enregistrés, choix des collègues plus rapide, sélection multiple plus fluide dans Mes vidéos.",
   "version_minimale": "",
   "obligatoire": false
 }
