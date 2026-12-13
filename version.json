@@ -1,8 +1,8 @@
 {
-  "version": "3.9.1",
+  "version": "3.9.2",
   "url": "https://github.com/caine777-data/podteleverseur-releases/releases/latest",
-  "notes": "Nouvelle version disponible.",
+  "notes": "Mise a jour en un clic sous Windows.",
   "version_minimale": "",
   "obligatoire": false,
-  "sha256": "715acb0d1ec93278e4e809a0992cade3b87977800f2c292c5ea2feaec2750152"
+  "sha256": "6227cea14e1770ea1a773d042e10dc5ad14a2f59c7062cd885ac6642797c833e"
 }
